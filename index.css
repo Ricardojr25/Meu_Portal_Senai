@@ -1,0 +1,119 @@
+/* 1. Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* border: palevioletred solid 1px; */
+}
+
+/* 2. Base da página */
+body {
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    background-color: #fff;
+}
+
+/* Imagens de fundo: ESQ e DIR */
+.fundo {
+    position: fixed;
+    width: 50%;
+    height: 100vh;
+    z-index: -1;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.fundo-esquerda {
+    left: 0;
+    background-image: url("./imgs/criancas.png");
+
+}
+
+.fundo-direita {
+    right: 0;
+    background-image: url("./imgs/menina.png");
+}
+
+/* Painel central com transparência */
+.Login {
+    width: 500px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.80);
+}
+
+.Login h1 {
+    font-size: 17.5px;
+    font-weight: normal;
+
+}
+
+.Logo {
+    display: block;
+    width: 320px;
+    max-width: 100%;
+    margin: 4px auto 36px;
+
+} 
+
+.Login h2 {
+    font-size: 17.6px;
+    font-weight: normal;
+    /* Alteração na largura */
+    width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 40px;
+}
+
+/* S. Formulário */
+
+input[type="text"],
+input[type="password"]{
+    display: block;
+    
+    /* Alteração: mesma largura da logo */
+    width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 14px 12px;
+    margin-bottom: 40px;
+    font-size: 16px;
+    color: #333; /* #333333 */
+    background-color: rgb(255, 255, 255);
+    border: 3px solid #c8c8c8;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus{
+    outline: none;
+    border-color: #4aa3e8;
+} 
+
+button{
+    padding: 12px 22px;
+    margin-bottom: 20px; /* margin: 0px 0px 20px 0px; */
+    font-size: 14px;
+    font-weight: bold;
+    font-style: italic;
+    background-color: #d73220;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+button:hover{
+    background-color: gray;
+}
+
+.links{font-size: 16px; padding: 10px}
+
+.links a{color: red;}
+
+a{color: red;}
